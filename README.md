@@ -1,0 +1,22 @@
+# MINI F66 停車練習
+
+使用瀏覽器開啟 `index.html` 即可遊玩。
+
+## 尺寸與比例
+
+全場使用每公尺 20 遊戲單位；駕駛視角、俯視圖、解答動畫與碰撞車身共用尺寸。
+
+- MINI Cooper F66 三門：長 3.876 m、車身寬 1.744 m（不含後視鏡）、軸距 2.495 m。
+- 垂直車格：長 5.5 m、寬 2.5 m。
+- 右側平行車格：長 6.0 m、寬 2.5 m。
+- 新手與標準模式使用相同車格規格；新手模式降低速度並放寬停穩要求。
+
+車身碰撞以不含後視鏡的矩形判定，轉向採簡化單軌模型。
+
+## 尺寸來源
+
+- [MINI Taiwan Cooper 技術規格](https://www.mini.com.tw/content/dam/MINI/marketTW/mini_com_tw/e-brochure/202501%20MINI%20F65%2066%203%205%20Cooper.pdf)
+- [建築技術規則建築設計施工編，第 60 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070115&flno=60)
+- [道路交通標誌標線號誌設置規則，第 190 條及附圖](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040014&flno=190)
+
+道路車格有不同尺寸配置，本遊戲的平行車格採長 6 m、寬 2.5 m。
